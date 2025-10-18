@@ -7,7 +7,7 @@ import expressAsyncHandler from "express-async-handler";
 
 import Stripe from "stripe";
 const stripe = new Stripe(
-  "sk_test_51OXLhdSE2hrDrRzawttAqlSSAHoOqdPtMkMAy9jGBREP6D1Vdq3PyE7IKXjRjk5pKiUPuCfw62fG54E56ZgUXcir00xhDLLgbA"
+  "Your Strip api key"
 );
 
 /**
